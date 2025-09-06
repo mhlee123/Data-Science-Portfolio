@@ -2,9 +2,8 @@
 # Data Science Portfolio [![Generic badge](https://img.shields.io/badge/repo%20status-Active-green.svg)](https://shields.io/)
 
 
-This repository contains some of the independent and acedemic projects that i have worked on throughout my data science journey which i find worth sharing.
+This repository contains some of the independent and acedemic projects that i have worked on throughout my data science journey.
 
->Comments, advices or any interesting ideas are always welcomed, buzz me at mhlee2907@gmail.com.
 
 ## Machine Learning
 - **[Stock Price Forecast Using Online Learning Model](https://github.com/mhlee123/Stock-Price-Forecast-Using-Online-Learning-Model) [![Generic badge](https://img.shields.io/badge/Python-v2.7-73b5a7.svg)](https://shields.io/)**   
